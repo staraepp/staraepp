@@ -1,7 +1,7 @@
-<img width="734" height="245" alt="_ (5)" src="https://github.com/user-attachments/assets/f89cce08-1300-4edb-b622-ca0efaacf11e" />
+<img width="1200" height="675" alt="IMG_1423" src="https://github.com/user-attachments/assets/3ffb517c-df43-4e1b-98a5-9bba92c2ab41" />
 
 ## hello!
 My name is Star! I started Roseline's && VKintox ARM64 architecture support,
 I mostly develop Prismshade (my Roblox shaders available for Linux, Android, Mac, and iOS!), Clide.
-Lived in Brazil for 9 years :P Currently live in the US.
+Want to reach me? info@staraep.fun
 https://staraep.fun
